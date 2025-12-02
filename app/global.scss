@@ -59,13 +59,13 @@ html body {
   margin-bottom: 20px;
   width: 100%;
   max-width: 1200px;
-  margin-inline: auto;     // centers the grid
-  justify-items: center;   // centers each card
+  margin-inline: auto;     
+  justify-items: center;   
 }
 
 .product-card {
   width: 100%;
-  max-width: 280px;        // PERFECT card size
+  max-width: 280px;        
   background: #fff;
   border: 1px solid #ddd;
   border-radius: 12px;
