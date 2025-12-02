@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Pixel 8 Pro",
+    "price": 79999,
+    "image": "https://lh3.googleusercontent.com/LDj3-pgnVeoxCjF0FbgMAXHFZdqTNIIdET1MWMSwn1xcGC9lzI8zQwVSMWkjuw52ucZ1K8_HyhKMrBQcE5cE7ZEBZFbPV8vJGTZvUw=e365-pa-nu-s0",
+    "description": "Google flagship phone with Tensor G3 chip, featuring a stunning 6.7-inch AMOLED display, ultra-fast performance for gaming and multitasking, long-lasting battery life, advanced camera system with AI-enhanced photography, and seamless integration with Google services for a smarter experience."
+
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15 Pro",
+    "price": 134999,
+    "image": "https://storage.googleapis.com/shy-pub/301826/1-1708517434930.jpeg",
+    "description": "Apple’s latest titanium smartphone featuring the powerful A17 Bionic chip, advanced camera system for stunning photography and video, immersive OLED display, long-lasting battery life, and seamless iOS experience designed for speed, efficiency, and reliability."
+  },
+  {
+    "id": 3,
+    "name": "Samsung S23 Ultra",
+    "price": 124999,
+    "image": "https://images.samsung.com/is/image/samsung/assets/in/smartphones/galaxy-s23/buy/720X720_1.jpg",
+    "description": "Premium Android smartphone featuring a 200MP ultra-high-resolution camera, stunning AMOLED display, powerful Snapdragon chipset for seamless performance, long-lasting battery, advanced AI photography features, and sleek modern design for an exceptional user experience."
+  },
+  {
+    "id": 4,
+    "name": "OnePlus 12",
+    "price": 69999,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSwTsjTRATQc3pouor6zGmKd4AFQiR0DqoYQ&s",
+    "description": "High-performance smartphone powered by the latest Snapdragon 8 Gen 3 chipset, offering blazing-fast processing speeds, energy efficiency, and smooth multitasking. Comes with ultra-fast charging support, a stunning display, advanced camera system, and sleek modern design for an exceptional mobile experience."
+  },
+  {
+    "id": 5,
+    "name": "Nothing Phone 2",
+    "price": 49999,
+    "image": "https://cdn.mos.cms.futurecdn.net/RCYScD3qKstAwdGMnQj9fn.jpg",
+    "description": "Innovative smartphone featuring a unique transparent back design with customizable Glyph LED notifications, seamless Android experience, powerful processor for smooth performance, advanced camera system, and fast charging capabilities, combining style and functionality for a standout user experience."
+  }
+]
+
